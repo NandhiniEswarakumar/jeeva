@@ -1,0 +1,67 @@
+:root{
+  --bg1: #ff6a88;
+  --bg2: #ff9a9e;
+  --card-bg: rgba(255,255,255,0.9);
+  --accent: #6b21a8;
+  --glass: rgba(255,255,255,0.12);
+  --radius: 20px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:'Poppins',system-ui,Segoe UI,Arial;
+  background: linear-gradient(135deg,var(--bg1),var(--bg2));
+  display:flex;align-items:center;justify-content:center;padding:24px;color:#222;
+}
+.stage{width:100%;max-width:980px;margin:20px auto;position:relative}
+.bg-lights{position:absolute;inset:0;background:radial-gradient(circle at 10% 20%, rgba(255,255,255,0.08), transparent 8%), radial-gradient(circle at 90% 80%, rgba(255,255,255,0.06), transparent 10%);border-radius:28px;pointer-events:none}
+.card{position:relative;padding:36px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06));backdrop-filter: blur(6px);box-shadow:0 10px 30px rgba(0,0,0,0.12);text-align:center}
+.logo{font-size:40px}
+.title{font-size:2rem;margin:10px 0 6px;color:#fff;font-weight:800;text-shadow:0 6px 20px rgba(0,0,0,0.25)}
+.subtitle{margin:0 0 18px;color:rgba(255,255,255,0.95);font-weight:600}
+.controls{display:flex;gap:12px;align-items:center;justify-content:center;margin:14px 0}
+.play{background:var(--accent);color:white;border:none;padding:12px 20px;border-radius:999px;font-weight:700;cursor:pointer;box-shadow:0 8px 18px rgba(107,33,168,0.28);transition:transform .14s ease,box-shadow .14s}
+.play:active{transform:translateY(2px);box-shadow:0 6px 14px rgba(107,33,168,0.2)}
+.message{margin-top:8px;color:#fff;font-weight:600}
+.credit{margin-top:18px;text-align:center;color:rgba(255,255,255,0.9);font-size:13px}
+
+.balloons{position:relative;height:90px;margin-top:20px}
+.balloon{display:inline-block;font-size:32px;opacity:0.95;transform-origin:center bottom}
+.b1{animation:floatUp 6s ease-in-out infinite;display:inline-block;margin-right:10px}
+.b2{animation:floatUp 5s ease-in-out .6s infinite;margin-left:6px}
+.b3{animation:floatUp 7s ease-in-out .2s infinite;margin-left:12px}
+
+@keyframes floatUp{
+  0%{transform:translateY(0) rotate(-6deg)}
+  50%{transform:translateY(-18px) rotate(6deg)}
+  100%{transform:translateY(0) rotate(-6deg)}
+}
+
+/* Responsive tweaks */
+@media (max-width:520px){
+  .card{padding:20px;border-radius:16px}
+  .title{font-size:1.5rem}
+  .logo{font-size:34px}
+  .play{padding:10px 16px}
+}
+
+/* small confetti burst */
+.confetti-burst{position:absolute;inset:0;pointer-events:none}
+.confetti{position:absolute;width:8px;height:12px;opacity:0.95;border-radius:2px}
+
+/* Lyrics area */
+.lyrics-wrap{margin:18px 0;display:flex;flex-direction:column;align-items:center}
+.lyrics-toggle{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);color:#fff;padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.12);transition:transform .12s}
+.lyrics-toggle:active{transform:translateY(2px)}
+.lyrics{width:100%;max-width:760px;background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));border-radius:14px;padding:12px;margin-top:12px;overflow:hidden;opacity:0;max-height:0;transition:opacity .35s ease,max-height .45s ease,padding .25s}
+.lyrics.open{opacity:1;max-height:50vh;padding:12px;overflow:auto}
+.poem-text{white-space:pre-wrap;color:rgba(255,255,255,0.95);line-height:1.45;font-weight:500}
+
+@media (max-width:520px){
+  .lyrics{padding:10px;border-radius:12px}
+  .lyrics-toggle{padding:10px 14px}
+}
+
+.lyrics-actions{display:flex;justify-content:center;margin-top:12px}
+.back-home{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.18);padding:8px 12px;border-radius:10px;cursor:pointer;font-weight:700}
+.back-home:active{transform:translateY(2px)}

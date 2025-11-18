@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Happy Birthday!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="bg-lights"></div>
+      <section class="card">
+        <div class="logo">🎉</div>
+        <h1 class="title">Happy Birthday, Jeeva❤️!</h1>
+        <p class="subtitle">Wishing you a day filled with love, laughter and unforgettable moments.</p>
+
+        <div class="controls">
+          <button id="playBtn" class="play">Play Song</button>
+          <audio id="birthday-audio" preload="auto">
+            <source src="jeevu.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+
+        <div class="message">
+          <p>Here's to another year of amazing memories — cheers to you!</p>
+        </div>
+
+          <div class="lyrics-wrap">
+            <button id="lyricsToggle" class="lyrics-toggle" aria-expanded="false">Read Poem</button>
+            <div id="lyrics" class="lyrics" hidden aria-hidden="true">
+              <div class="poem-text">Hey Jeeva… from the first day that we met,
+  I knew you were the kind I’d never forget.
+  The  laughs, late-night talks,
+  dreams and endless walks—
+  Every little moment with you
+  Feels like a memory turning brand new.
+
+  Yeah, I mess up sometimes,
+  I’ve hurt you in silly fights…
+  But somehow you still stay,
+  You choose me anyway.
+
+  Oh Jeevashre…
+  You turned my college life into a highlight reel,
+  Every scene with you just feels so real.
+  Happy, sad, crazy days—
+  You’re the one who stayed always.
+  You’re my forever friend,
+  My once-in-a-lifetime blend…
+  And girl, I don’t wanna lose you
+  At any point, not ever again.
+
+  You know all my highs,
+  You’ve held me through my lows…
+  You’re the only one
+  Who truly gets my soul.
+  I want you to shine,
+  I want you to fly,
+  Chase every dream
+  And touch the sky.
+  And I’ll be right here cheering
+  Every time you rise.
+
+  Oh Jeevashre…
+  You turned my college life into a highlight reel,
+  Every scene with you just feels so real.
+  Happy, sad, crazy days—
+  You’re the one who stayed always.
+  You’re my forever friend,
+  My once-in-a-lifetime blend…
+  No one could ever take
+  The place you have in my heart again.
+
+  Stay happy, stay bright,
+  Keep glowing in your light…
+  My forever friend—
+  That’s you, Jeevashre. 💛</div>
+              <div class="lyrics-actions">
+                <button id="backHome" class="back-home">Back to Home</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="balloons" aria-hidden="true">
+          <span class="balloon b1">🎈</span>
+          <span class="balloon b2">🎈</span>
+          <span class="balloon b3">🎈</span>
+        </div>
+      </section>
+      <footer class="credit">Achieve your dreams, Jeeva!</footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
